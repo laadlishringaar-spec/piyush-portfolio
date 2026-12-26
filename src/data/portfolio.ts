@@ -14,7 +14,7 @@ export type Project = {
   slug: string;
   name: string;
   category: string;
-  status: "Completed" | "In development" | "Early project";
+  status: "Completed" | "In development" | "Early project" | "Not for Public";
   year: string;
   short: string;
   intro: string;
@@ -39,7 +39,7 @@ export const projects: Project[] = [
   },
   {
     slug: "pm-shri-gsss-veerwara", name: "PM SHRI GSSS Veerwara Website", category: "INSTITUTIONAL WEB DEVELOPMENT",
-    status: "Completed", year: "2026", accent: "blue", featured: true,
+    status: "Not for Public", year: "2026", accent: "blue", featured: true,
     short: "PM SHRI GSSS Veerwara ke liye banayi gayi school website — school ki online presence ko present karne wala project.",
     intro: "Maine PM SHRI GSSS Veerwara ke liye school website banayi. Ye project mere liye meaningful hai kyunki ye mere apne school se connected hai. Website ka live version portfolio se directly access kiya ja sakta hai.",
     focus: ["Web Development", "Website Design", "Content Presentation"],

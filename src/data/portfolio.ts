@@ -38,6 +38,16 @@ export const projects: Project[] = [
     href: identity.laadliUrl,
   },
   {
+    slug: "orbitguard-ai", name: "OrbitGuard AI", category: "ASTRONOMY / SCIENTIFIC SOFTWARE",
+    status: "In development", year: "2026", accent: "pink", featured: true,
+    short: "Astronomy-focused scientific workspace for exploring observations, analysing light curves and working with telescope tools.",
+    intro: "OrbitGuard AI ek astronomy aur scientific research platform hai jise main actively develop kar raha hoon. Isme light-curve analysis ke liye CSV/FITS data import, data quality filtering, transit analysis, synthetic observation demos aur astronomy-focused workspaces par kaam ho raha hai. Project abhi development mein hai; listed tools ko completed production-grade observatory system nahi samajhna chahiye.",
+    focus: ["JavaScript", "React", "Astronomy Engine", "CSV / FITS Data", "Scientific Visualization", "Astronomy"],
+    highlights: ["CSV and FITS light-curve import with column selection", "Data preview, validation and quality filtering", "Transit and variable-star analysis with synthetic demos", "Astronomy workspaces and telescope-control interface experiments"],
+    lessons: "Scientific data ko validate aur analyse karna, astronomy concepts ko usable software tools mein translate karna, aur complex interfaces ko incrementally build karna.",
+    href: null,
+  },
+  {
     slug: "buddy-ai", name: "Buddy AI", category: "LOCAL AI / PYTHON",
     status: "In development", year: "ONGOING", accent: "blue", featured: true,
     short: "Privacy-first local desktop assistant with conversational logic, voice experiments and persistent memory.",

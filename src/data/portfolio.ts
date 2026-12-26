@@ -38,6 +38,16 @@ export const projects: Project[] = [
     href: identity.laadliUrl,
   },
   {
+    slug: "pm-shri-gsss-veerwara", name: "PM SHRI GSSS Veerwara Website", category: "INSTITUTIONAL WEB DEVELOPMENT",
+    status: "Completed", year: "2026", accent: "blue", featured: true,
+    short: "PM SHRI GSSS Veerwara ke liye banayi gayi school website — school ki online presence ko present karne wala project.",
+    intro: "Maine PM SHRI GSSS Veerwara ke liye school website banayi. Ye project mere liye meaningful hai kyunki ye mere apne school se connected hai. Website ka live version portfolio se directly access kiya ja sakta hai.",
+    focus: ["Web Development", "Website Design", "Content Presentation"],
+    highlights: ["School-focused website created for PM SHRI GSSS Veerwara", "Public-facing school information and online presence", "Live website linked for visitors to explore"],
+    lessons: "Ek real institution ke liye website banana, information ko online present karna aur apne school community se connected project par kaam karna.",
+    href: "https://pmshrigsssveerwara.netlify.app/" as string | null,
+  },
+  {
     slug: "orbitguard-ai", name: "OrbitGuard AI", category: "ASTRONOMY / SCIENTIFIC SOFTWARE",
     status: "In development", year: "2026", accent: "pink", featured: true,
     short: "Astronomy-focused scientific workspace for exploring observations, analysing light curves and working with telescope tools.",

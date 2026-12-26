@@ -45,7 +45,7 @@ export const projects: Project[] = [
     focus: ["JavaScript", "React", "Astronomy Engine", "CSV / FITS Data", "Scientific Visualization", "Astronomy"],
     highlights: ["CSV and FITS light-curve import with column selection", "Data preview, validation and quality filtering", "Transit and variable-star analysis with synthetic demos", "Astronomy workspaces and telescope-control interface experiments"],
     lessons: "Scientific data ko validate aur analyse karna, astronomy concepts ko usable software tools mein translate karna, aur complex interfaces ko incrementally build karna.",
-    href: null,
+    href: "https://orbitguard-nine.vercel.app/" as string | null,
   },
   {
     slug: "buddy-ai", name: "Buddy AI", category: "LOCAL AI / PYTHON",
